@@ -1,0 +1,12 @@
+{
+  "labels": ["shipping_delay", "website_bug"],
+  "confidence_notes": {
+    "shipping_delay": "Accepted: tracking still shows label created after three days and delivery is now late.",
+    "payment_issue": "Rejected: no payment or billing problem is described.",
+    "product_defect": "Rejected: no defect or malfunction in the product itself is mentioned.",
+    "website_bug": "Accepted: the chat widget timed out twice, indicating a web interaction failure.",
+    "account_access": "Rejected: no account login or access issue is present.",
+    "general_inquiry": "Rejected: the text describes a delivery issue, not a general question."
+  },
+  "rationale": "The ticket reports a delayed shipment while also noting a website/chat widget failure, so shipping_delay and website_bug both apply."
+}
